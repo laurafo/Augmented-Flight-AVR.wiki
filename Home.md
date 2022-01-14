@@ -7,10 +7,13 @@ by Nadine Kupitza & Laura Forster
 Augmented and Virtual Reality
 
 University of Applied Sciences Ingolstadt
+
 Faculty of Computer Science
+
 User Experience Design Master
 
 Date of Submission: 14.01.2022
+
 Lecturers: Prof. Dr. Munir Georges, Andreas Riegler, Tamara von Sawitzky
 
 ***
